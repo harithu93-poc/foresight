@@ -1,0 +1,27 @@
+# Orchestration — the graph engine that wires agents together
+langgraph>=0.2.0
+
+# LLM client — talks to Claude (via OpenRouter) for the reasoning agents
+openai>=1.50.0
+
+# Data wrangling — every agent passes data around as DataFrames
+pandas>=2.0.0
+numpy>=1.24.0
+
+# HTTP calls — the SEC EDGAR connector uses this directly (no heavy SDK needed)
+requests>=2.31.0
+
+# Config — keeps API keys out of source code
+python-dotenv>=1.0.0
+
+# Time-series forecasting — the trend forecasting agent's Holt's-method model
+statsmodels>=0.14.0
+
+# Demo dashboard
+streamlit>=1.32.0
+plotly>=5.18.0
+
+# Churn model — gradient boosting + explainability
+xgboost>=2.0.0
+shap>=0.44.0
+scikit-learn>=1.3.0

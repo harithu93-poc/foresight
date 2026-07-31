@@ -1,0 +1,9 @@
+[
+  {"end_date": "2020-08-01", "value": 3522000, "form": "10-K", "fiscal_period": "FY", "fiscal_year": 2020},
+  {"end_date": "2021-07-31", "value": 4165000, "form": "10-K", "fiscal_period": "FY", "fiscal_year": 2021},
+  {"end_date": "2022-07-30", "value": 3795000, "form": "10-K", "fiscal_period": "FY", "fiscal_year": 2022},
+  {"end_date": "2023-07-29", "value": 3297000, "form": "10-K", "fiscal_period": "FY", "fiscal_year": 2023},
+  {"end_date": "2025-11-01", "value": 2434000, "form": "10-Q", "fiscal_period": "Q1", "fiscal_year": 2026},
+  {"end_date": "2026-01-31", "value": 2288000, "form": "10-Q", "fiscal_period": "Q2", "fiscal_year": 2026},
+  {"end_date": "2026-05-02", "value": 2309000, "form": "10-Q", "fiscal_period": "Q3", "fiscal_year": 2026}
+]
